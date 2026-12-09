@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Business-Payroll?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Business-Payroll?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Small-Business-Payroll?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Small-Business-Payroll?style=flat-square&color=green" alt="License" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Small-Business-Payroll?style=flat-square&color=orange" alt="Last Commit" />
@@ -72,7 +72,7 @@ The global small business payroll software market is estimated at **$10.5B USD (
 
 ## Open-Source GitHub Projects
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![n8n stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&label=Stars&color=white)](https://github.com/n8n-io/n8n/stargazers) | **[n8n](https://github.com/n8n-io/n8n)** | Fair-code/open-source workflow automation tool used to automate timesheet cut-off reminders, payroll approval notifications, and encrypted payslip distribution. |
 | [![paperless-ngx stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&label=Stars&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | Self-hosted OCR archiving of payroll registers, tax filing receipts, and signed employee tax declarations. |
@@ -95,7 +95,7 @@ The global small business payroll software market is estimated at **$10.5B USD (
 
 ### Additional Strong Open-Source Options
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Horilla stars](https://img.shields.io/github/stars/horilla/horilla?style=social&label=Stars&color=white)](https://github.com/horilla/horilla/stargazers) | **[Horilla](https://github.com/horilla/horilla)** | Modern open-source Django HRMS with a dedicated payroll module supporting allowances, deductions, tax brackets, attendance-linked pay, and downloadable payslips. |
 | [![OpenHRMS stars](https://img.shields.io/github/stars/openhrms/openhrms?style=social&label=Stars&color=white)](https://github.com/openhrms/openhrms/stargazers) | **[OpenHRMS](https://github.com/openhrms/openhrms)** | Full-featured open-source human resource management suite extending Odoo with granular payroll rules, employee loans, advance salary tracking, and biometric attendance sync. |
