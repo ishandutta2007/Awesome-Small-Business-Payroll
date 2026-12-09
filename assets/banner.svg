@@ -1,0 +1,178 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for accent line -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Floating particles -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Subtle grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated floating particles -->
+  <g id="particles">
+    <circle cx="100" cy="80" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="6s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="200" cy="200" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="200;180;200" dur="5s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="5s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="350" cy="120" r="4" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="120;100;120" dur="7s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="7s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="500" cy="250" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="250;230;250" dur="4s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle cx="650" cy="70" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="70;50;70" dur="6s" repeatCount="indefinite" begin="1.5s"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="6s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle cx="800" cy="180" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="180;160;180" dur="5s" repeatCount="indefinite" begin="0.8s"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="5s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    <circle cx="950" cy="100" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="100;80;100" dur="7s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="7s" repeatCount="indefinite" begin="2.5s"/>
+    </circle>
+    <circle cx="1100" cy="220" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="220;200;220" dur="4s" repeatCount="indefinite" begin="1.2s"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="4s" repeatCount="indefinite" begin="1.2s"/>
+    </circle>
+  </g>
+  
+  <!-- Animated flowing waves at bottom -->
+  <g id="waves" opacity="0.15">
+    <path d="M0,250 Q300,200 600,250 T1200,250 L1200,300 L0,300 Z" fill="url(#accentGradient)">
+      <animate attributeName="d" 
+        values="M0,250 Q300,200 600,250 T1200,250 L1200,300 L0,300 Z;
+                M0,260 Q300,210 600,260 T1200,260 L1200,300 L0,300 Z;
+                M0,250 Q300,200 600,250 T1200,250 L1200,300 L0,300 Z" 
+        dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,270 Q300,220 600,270 T1200,270 L1200,300 L0,300 Z" fill="url(#accentGradient)">
+      <animate attributeName="d" 
+        values="M0,270 Q300,220 600,270 T1200,270 L1200,300 L0,300 Z;
+                M0,280 Q300,230 600,280 T1200,280 L1200,300 L0,300 Z;
+                M0,270 Q300,220 600,270 T1200,270 L1200,300 L0,300 Z" 
+        dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Animated geometric shapes (subtle, in background) -->
+  <g id="shapes" opacity="0.08">
+    <rect x="150" y="150" width="60" height="60" fill="url(#accentGradient)" rx="8">
+      <animateTransform attributeName="transform" type="rotate" values="0 180 180; 360 180 180" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="900" cy="200" r="40" fill="url(#accentGradient)">
+      <animate attributeName="r" values="40;50;40" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="400,50 430,100 370,100" fill="url(#accentGradient)">
+      <animateTransform attributeName="transform" type="rotate" values="0 400 75; -360 400 75" dur="15s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Accent line with animated gradient -->
+  <line x1="100" y1="120" x2="1100" y2="120" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <animate attributeName="stroke-dasharray" values="10,20; 20,10; 10,20" dur="3s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Title - Foreground, always visible -->
+  <text x="600" y="100" 
+        font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" 
+        font-size="42" 
+        font-weight="800" 
+        fill="url(#titleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle"
+        filter="url(#textGlow)"
+        style="letter-spacing: -0.02em;">
+    Awesome Small Business Payroll
+  </text>
+  
+  <!-- Subtitle - Foreground, always visible -->
+  <text x="600" y="155" 
+        font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" 
+        font-size="18" 
+        font-weight="400" 
+        fill="url(#subtitleGradient)" 
+        text-anchor="middle" 
+        dominant-baseline="middle"
+        style="letter-spacing: 0.01em;">
+    Curated SaaS &amp; Open-Source Payroll Solutions for SMBs
+  </text>
+  
+  <!-- Tech tags - Foreground -->
+  <g font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" text-anchor="middle" dominant-baseline="middle">
+    <rect x="450" y="180" width="100" height="28" rx="14" fill="rgba(88,166,255,0.15)" stroke="rgba(88,166,255,0.4)" stroke-width="1"/>
+    <text x="500" y="194" fill="#58a6ff">💰 Payroll</text>
+    
+    <rect x="560" y="180" width="120" height="28" rx="14" fill="rgba(163,113,247,0.15)" stroke="rgba(163,113,247,0.4)" stroke-width="1"/>
+    <text x="620" y="194" fill="#a371f7">🏢 Small Business</text>
+    
+    <rect x="690" y="180" width="100" height="28" rx="14" fill="rgba(247,129,102,0.15)" stroke="rgba(247,129,102,0.4)" stroke-width="1"/>
+    <text x="740" y="194" fill="#f78166">⭐ Awesome List</text>
+  </g>
+  
+  <!-- Bottom subtle indicator -->
+  <g transform="translate(600, 260)" opacity="0.6">
+    <circle r="3" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle r="3" fill="#a371f7" cx="20">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+    <circle r="3" fill="#f78166" cx="40">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+  </g>
+</svg>
